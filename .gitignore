@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env.local
+.env.production
+
+# Docker volumes (contains database data and other persistent storage)
+volumes/db/data/
+volumes/storage/
+volumes/logs/
+
+# Backup files
+*.sql
+*.dump
+backup/
+backups/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+tmp/
+temp/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Node modules (if using any custom scripts)
+node_modules/
+npm-debug.log
+yarn-error.log
